@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-22T12:17:30.486828900Z",
+  "cluster_size": 5,
+  "rounds": 3,
+  "preloaded_committed_writes": 25,
+  "total_acknowledged_committed_writes": 28,
+  "killed_leader_ids": [0, 2, 3],
+  "failover_ms": [530, 511, 522],
+  "failover_avg_ms": 521.0,
+  "failover_max_ms": 530,
+  "committed_writes_lost_after_all_rounds": 0,
+  "restarted_nodes_rejoined": 3,
+  "java_version": "21.0.11",
+  "available_processors": 16
+}

@@ -1,0 +1,10 @@
+﻿build/
+run/
+evidence/benchmark-run/
+evidence/chaos-run/
+*.class
+*.jar
+*.iml
+.idea/
+out/
+EOF

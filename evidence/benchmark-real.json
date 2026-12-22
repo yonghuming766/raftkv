@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-22T12:17:50.004983200Z",
+  "operation": "PUT",
+  "peers": 5,
+  "ops_requested": 200,
+  "concurrency": 4,
+  "value_bytes": 64,
+  "successes": 200,
+  "errors": 0,
+  "verified_gets": 200,
+  "elapsed_seconds": 2.9735,
+  "throughput_ops_per_sec": 67.26,
+  "latency_ms": {"p50": 56.271, "p95": 93.926, "p99": 117.014, "max": 121.368},
+  "java_version": "21.0.11",
+  "os": "Windows 11 10.0",
+  "available_processors": 16,
+  "leader_id": 0,
+  "reachable_nodes": 5
+}
