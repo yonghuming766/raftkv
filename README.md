@@ -2,6 +2,8 @@
 
 用 **Java 21 标准库从零实现**的固定成员 Raft 分布式键值存储：Leader 选举、日志复制、WAL、持久化、快照、InstallSnapshot、故障注入测试和 `kvctl` 客户端齐全。不依赖 Netty、Spring 或任何第三方库。
 
+**GitHub 仓库：<https://github.com/yonghuming766/raftkv>**
+
 > 这是课程/个人作品级别的完整协议实现，不是生产数据库。性能数字来自本机回环 5 个 JVM 的实测，详见下文。
 
 ## 为什么这个项目适合后端校招
